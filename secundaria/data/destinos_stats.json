@@ -1,19 +1,19 @@
 {
-  "fecha_adjudicacion": "26/11/2026",
-  "fecha_publicacion": "26/11/2026",
-  "total_plazas": 306,
-  "total_secundaria": 173,
+  "fecha_adjudicacion": "01/12/2026",
+  "fecha_publicacion": "30/11/2026",
+  "total_plazas": 215,
+  "total_secundaria": 122,
   "total_vacantes": 0,
   "total_sustituciones_indet": 0,
   "total_sustituciones_det": 0,
   "total_itinerantes": 0,
   "total_jornada_parcial": 0,
   "cuerpos": {
-    "PROFESORES ESPECIALISTAS EN SECTORES SINGULARES DE FORMACIÓN PROFESIO": 19,
-    "MAESTROS": 133,
-    "PROFESORES DE ENSEÑANZA SECUNDARIA": 142,
-    "PROFESORES DE MÚSICA Y ARTES ESCÉNICAS": 6,
-    "PROFESORES DE ARTES PLÁSTICAS Y DISEÑO": 2,
-    "PROFESORES DE ESCUELA OFICIAL DE IDIOMAS": 4
+    "PROFESORES ESPECIALISTAS EN SECTORES SINGULARES DE FORMACIÓN PROFESIO": 13,
+    "MAESTROS": 93,
+    "PROFESORES DE ENSEÑANZA SECUNDARIA": 95,
+    "PROFESORES DE MÚSICA Y ARTES ESCÉNICAS": 8,
+    "PROFESORES DE ARTES PLÁSTICAS Y DISEÑO": 4,
+    "PROFESORES DE ESCUELA OFICIAL DE IDIOMAS": 2
   }
 }
