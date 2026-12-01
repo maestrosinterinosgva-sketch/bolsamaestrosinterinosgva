@@ -1447,5 +1447,68 @@
         "convocados": 22
       }
     }
+  },
+  {
+    "fecha": "01/12/2026",
+    "total_plazas": 84,
+    "total_convocados": 5849,
+    "especialidades": {
+      "INF": {
+        "plazas": 19,
+        "corte_num": 12539,
+        "corte_nombre": "PUERTO VAÑO, SANDRA",
+        "activos_espera": 2491,
+        "convocados": 3560
+      },
+      "PRI": {
+        "plazas": 31,
+        "corte_num": 15975,
+        "corte_nombre": "RUBIO MARTINEZ, INMACULADA",
+        "activos_espera": 512,
+        "convocados": 2047
+      },
+      "PT": {
+        "plazas": 16,
+        "corte_num": 13480,
+        "corte_nombre": "BOILS BENAVENT, SILVIA",
+        "activos_espera": 94,
+        "convocados": 486
+      },
+      "AL": {
+        "plazas": 7,
+        "corte_num": null,
+        "corte_nombre": "ROSADO SORIANO, ISMAEL",
+        "activos_espera": 60,
+        "convocados": 332
+      },
+      "EF": {
+        "plazas": 3,
+        "corte_num": 15783,
+        "corte_nombre": "ROJO MONDRIA, CARMIÑA",
+        "activos_espera": 152,
+        "convocados": 427
+      },
+      "MUS": {
+        "plazas": 1,
+        "corte_num": 12143,
+        "corte_nombre": "GARCIA SAIZ, SONIA",
+        "activos_espera": 30,
+        "convocados": 199
+      },
+      "ING": {
+        "plazas": 7,
+        "corte_num": null,
+        "corte_nombre": "DIAZ RENTERO, MARCOS",
+        "activos_espera": 53,
+        "convocados": 485
+      },
+      "FRA": {
+        "plazas": 0,
+        "corte_num": null,
+        "corte_nombre": null,
+        "activos_espera": 3,
+        "convocados": 23
+      }
+    }
   }
 ]
