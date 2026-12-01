@@ -338,5 +338,74 @@ class TestInterinosDataAndMetrics(unittest.TestCase):
         self.assertIn("updateEvoKpis", js)
         self.assertIn("currentEvoPersonalSeries", js)
 
+    def test_14_habilitaciones_extra_persistence(self):
+        """Verificar que las habilitaciones extra (difícil cobertura / nuevas menciones) se aplican y persisten"""
+        import tempfile
+        import shutil
+        import parse_data
+
+        tmp_dir = tempfile.mkdtemp()
+        try:
+            # Simular una habilitación previa (ej. difícil cobertura en noviembre por ING)
+            hab_path = os.path.join(tmp_dir, "habilitaciones_extra.json")
+            with open(hab_path, "w", encoding="utf-8") as f:
+                json.dump({"PEREZ GOMEZ, ANA": ["ING"]}, f)
+
+            participants = [
+                {
+                    "bolsa_num": 100,
+                    "name": "PEREZ GOMEZ, ANA",
+                    "services": "AMB SERVEIS",
+                    "specialties": ["PT"],
+                    "specialties_deactivated": []
+                },
+                {
+                    "bolsa_num": 101,
+                    "name": "LOPEZ RUIZ, CARLOS",
+                    "services": "AMB SERVEIS",
+                    "specialties": ["PRI"],
+                    "specialties_deactivated": []
+                }
+            ]
+            adjudicaciones = [
+                {
+                    "adj_order": 50,
+                    "name": "PEREZ GOMEZ, ANA",
+                    "status": "Ha participat",
+                    "plaza": None
+                },
+                {
+                    "adj_order": 51,
+                    "name": "LOPEZ RUIZ, CARLOS",
+                    "status": "Adjudicat",
+                    "plaza": {
+                        "type": "SUBSTITUCIÓ",
+                        "center": "CEIP TEST",
+                        "spec_code": "121",
+                        "spec_name": "Llengua Estrangera: Anglés",
+                        "code": "123456",
+                        "jornada": "Completa",
+                        "spec_acronym": "ING"
+                    }
+                }
+            ]
+
+            consolidated, stats = parse_data.build_combined_dataset(
+                participants, adjudicaciones, fecha_adj="01/12/2026", output_dir=tmp_dir
+            )
+
+            ana = next(p for p in consolidated if p["name"] == "PEREZ GOMEZ, ANA")
+            self.assertIn("PT", ana["specialties"])
+            self.assertIn("ING", ana["specialties"], "Debe conservar ING desde habilitaciones_extra.json")
+
+            carlos = next(p for p in consolidated if p["name"] == "LOPEZ RUIZ, CARLOS")
+            self.assertIn("ING", carlos["specialties"])
+
+            with open(hab_path, "r", encoding="utf-8") as f:
+                saved_hab = json.load(f)
+            self.assertIn("ING", saved_hab.get("LOPEZ RUIZ, CARLOS", []), "Debe persistir la nueva especialidad adjudicada")
+        finally:
+            shutil.rmtree(tmp_dir, ignore_errors=True)
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

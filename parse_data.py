@@ -296,9 +296,43 @@ def parse_adjudicaciones(pdf_path="adjudicaciones309.pdf"):
     print(f"[OK] Entradas de adjudicación en {pdf_path}: {len(parsed_entries)}")
     return parsed_entries
 
+def load_habilitaciones_extra(output_dir="data"):
+    """Carga el registro acumulativo de habilitaciones extra (nuevas menciones o difícil cobertura)."""
+    hab_file = os.path.join(output_dir, "habilitaciones_extra.json")
+    if not os.path.exists(hab_file):
+        hab_file = os.path.join(os.path.dirname(__file__), "data", "habilitaciones_extra.json")
+    hab_map = {}
+    if os.path.exists(hab_file):
+        try:
+            with open(hab_file, "r", encoding="utf-8") as f:
+                raw = json.load(f)
+            if isinstance(raw, dict):
+                for k, specs in raw.items():
+                    nk = normalize_text(k)
+                    if nk and isinstance(specs, list):
+                        hab_map[nk] = list(dict.fromkeys(str(s).strip().upper() for s in specs if str(s).strip()))
+        except Exception as e:
+            print(f"[!] Error al cargar habilitaciones_extra.json: {e}")
+    return hab_map
+
+
+def save_habilitaciones_extra(hab_map, output_dir="data"):
+    """Guarda el registro acumulativo de habilitaciones extra en output_dir."""
+    os.makedirs(output_dir, exist_ok=True)
+    hab_file = os.path.join(output_dir, "habilitaciones_extra.json")
+    try:
+        ordered = {k: sorted(set(v)) for k, v in sorted(hab_map.items()) if v}
+        with open(hab_file, "w", encoding="utf-8") as f:
+            json.dump(ordered, f, ensure_ascii=False, indent=2)
+    except Exception as e:
+        print(f"[!] Error al guardar habilitaciones_extra.json: {e}")
+
+
 def build_combined_dataset(participants, adjudicaciones, fecha_adj="03/09/2026", output_dir="data"):
     print(f"Total participants (ini_2026): {len(participants)}")
     print(f"Total adjudicaciones: {len(adjudicaciones)}")
+
+    hab_extra = load_habilitaciones_extra(output_dir)
 
     p_idx = 0
     matched_adj = 0
@@ -335,6 +369,10 @@ def build_combined_dataset(participants, adjudicaciones, fecha_adj="03/09/2026",
                 acr = a["plaza"]["spec_acronym"]
                 if acr not in found_p["specialties"]:
                     found_p["specialties"].append(acr)
+                    nk = normalize_text(found_p["name"])
+                    hab_extra.setdefault(nk, [])
+                    if acr not in hab_extra[nk]:
+                        hab_extra[nk].append(acr)
         else:
             norm_a = normalize_text(a["name"])
             direct_p = next((p for p in participants if normalize_text(p["name"]) == norm_a and not p.get("in_adjudicacion")), None)
@@ -344,19 +382,40 @@ def build_combined_dataset(participants, adjudicaciones, fecha_adj="03/09/2026",
                 direct_p["adj_order"] = a["adj_order"]
                 direct_p["status"] = a["status"]
                 direct_p["plaza"] = a["plaza"]
+                if a["plaza"] and a["plaza"].get("spec_acronym"):
+                    acr = a["plaza"]["spec_acronym"]
+                    if acr not in direct_p["specialties"]:
+                        direct_p["specialties"].append(acr)
+                        hab_extra.setdefault(norm_a, [])
+                        if acr not in hab_extra[norm_a]:
+                            hab_extra[norm_a].append(acr)
             else:
+                acr = a["plaza"]["spec_acronym"] if a.get("plaza") and a["plaza"].get("spec_acronym") else None
                 new_p = {
                     "bolsa_num": None,
                     "name": a["name"],
                     "services": "AMB SERVEIS",
-                    "specialties": [a["plaza"]["spec_acronym"]] if a.get("plaza") and a["plaza"].get("spec_acronym") else [],
+                    "specialties": [acr] if acr else [],
                     "specialties_deactivated": [],
                     "in_adjudicacion": True,
                     "adj_order": a["adj_order"],
                     "status": a["status"],
                     "plaza": a["plaza"]
                 }
+                if acr:
+                    hab_extra.setdefault(norm_a, [])
+                    if acr not in hab_extra[norm_a]:
+                        hab_extra[norm_a].append(acr)
                 participants.append(new_p)
+
+    # Aplicar memoria acumulativa de habilitaciones extra (nuevas menciones / difícil cobertura)
+    for p in participants:
+        nk = normalize_text(p["name"])
+        for extra_sp in hab_extra.get(nk, []):
+            if extra_sp not in p["specialties"]:
+                p["specialties"].append(extra_sp)
+
+    save_habilitaciones_extra(hab_extra, output_dir)
 
     # Cargar mapa oficial de acreditaciones de idiomas (B2, C1, C2)
     acred_map_file = os.path.join(output_dir, "acreditaciones_map.json")
