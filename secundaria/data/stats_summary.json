@@ -1,8 +1,8 @@
 {
-  "fecha_adjudicacion": "01/12/2026",
-  "total_participantes_bolsa": 42203,
-  "total_adjudicaciones_hoy": 10727,
-  "total_plazas_adjudicadas": 126,
+  "fecha_adjudicacion": "03/12/2026",
+  "total_participantes_bolsa": 42165,
+  "total_adjudicaciones_hoy": 11093,
+  "total_plazas_adjudicadas": 116,
   "total_especialidades": 231,
   "especialidades": {
     "201": {
@@ -10,17 +10,17 @@
       "name": "FILOSOFIA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 431,
-      "total_convocados_adj": 153,
-      "total_plazas_hoy": 5,
-      "total_desactivados": 105,
+      "total_convocados_adj": 150,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 106,
       "total_no_participat": 0,
       "total_activos_espera": 43,
-      "corte_bolsa_num": 85,
+      "corte_bolsa_num": 84,
       "ultimo_adjudicado": {
-        "name": "SANTANA ESTEVE, LAURA",
-        "adj_order": 85,
-        "bolsa_num": 85,
-        "centro": "MELIANA(46018989)IES LA GARRIGOSA"
+        "name": "ESTEVE GARCIA, JULIA",
+        "adj_order": 84,
+        "bolsa_num": 84,
+        "centro": "ELX(03012773)IES TIRANT LO BLANC"
       }
     },
     "202": {
@@ -41,35 +41,30 @@
       "name": "LLATÍ",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 266,
-      "total_convocados_adj": 57,
-      "total_plazas_hoy": 1,
+      "total_convocados_adj": 56,
+      "total_plazas_hoy": 0,
       "total_desactivados": 51,
       "total_no_participat": 1,
       "total_activos_espera": 4,
-      "corte_bolsa_num": 36,
-      "ultimo_adjudicado": {
-        "name": "JIMENEZ AGUILAR, ZAHIRA",
-        "adj_order": 36,
-        "bolsa_num": 36,
-        "centro": "MONTSERRAT(46023924)IES ALCALANS"
-      }
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "204": {
       "code": "204",
       "name": "LLENGUA CASTELLANA I LITERATURA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1303,
-      "total_convocados_adj": 348,
+      "total_convocados_adj": 343,
       "total_plazas_hoy": 5,
-      "total_desactivados": 292,
+      "total_desactivados": 291,
       "total_no_participat": 3,
-      "total_activos_espera": 48,
-      "corte_bolsa_num": 319,
+      "total_activos_espera": 44,
+      "corte_bolsa_num": 240,
       "ultimo_adjudicado": {
-        "name": "LLOPIS DOÑATE, MODESTO",
-        "adj_order": 319,
-        "bolsa_num": 319,
-        "centro": "BENICARLÓ(12003390)IES JOAN COROMINES"
+        "name": "CORDERO PARIS, MIRIAM",
+        "adj_order": 240,
+        "bolsa_num": 240,
+        "centro": "VALÈNCIA(46018138)IES ORRIOLS"
       }
     },
     "205": {
@@ -77,17 +72,17 @@
       "name": "GEOGRAFIA I HISTÒRIA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1974,
-      "total_convocados_adj": 959,
-      "total_plazas_hoy": 6,
-      "total_desactivados": 395,
+      "total_convocados_adj": 958,
+      "total_plazas_hoy": 9,
+      "total_desactivados": 393,
       "total_no_participat": 3,
-      "total_activos_espera": 555,
-      "corte_bolsa_num": 154,
+      "total_activos_espera": 553,
+      "corte_bolsa_num": 897,
       "ultimo_adjudicado": {
-        "name": "MARTINEZ MARTINEZ, GABRIEL",
-        "adj_order": 154,
-        "bolsa_num": 154,
-        "centro": "VINARÒS(12003468)IES JOSÉ VILAPLANA"
+        "name": "TORMOS CASAMAYOR, SILVIA",
+        "adj_order": 897,
+        "bolsa_num": 897,
+        "centro": "ALZIRA(46000754)CIPFP LUIS SUÑER SANCHIS"
       }
     },
     "206": {
@@ -95,17 +90,17 @@
       "name": "MATEMÀTIQUES",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 2088,
-      "total_convocados_adj": 641,
-      "total_plazas_hoy": 6,
+      "total_convocados_adj": 639,
+      "total_plazas_hoy": 9,
       "total_desactivados": 566,
       "total_no_participat": 4,
-      "total_activos_espera": 65,
-      "corte_bolsa_num": 205,
+      "total_activos_espera": 60,
+      "corte_bolsa_num": 312,
       "ultimo_adjudicado": {
-        "name": "FAUS CAMARENA, RAFAEL",
-        "adj_order": 205,
-        "bolsa_num": 205,
-        "centro": "RIBA-ROJA DE TÚRIA(46020327)IES PLA DE NADAL"
+        "name": "FABREGAT GARCIA, CLARA",
+        "adj_order": 312,
+        "bolsa_num": 312,
+        "centro": "CASTELLÓ DE LA PLANA(12001307)IES POLITÈCNIC"
       }
     },
     "207": {
@@ -113,17 +108,17 @@
       "name": "FÍSICA I QUÍMICA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1442,
-      "total_convocados_adj": 467,
-      "total_plazas_hoy": 4,
-      "total_desactivados": 408,
+      "total_convocados_adj": 464,
+      "total_plazas_hoy": 7,
+      "total_desactivados": 406,
       "total_no_participat": 2,
-      "total_activos_espera": 53,
-      "corte_bolsa_num": 206,
+      "total_activos_espera": 49,
+      "corte_bolsa_num": 203,
       "ultimo_adjudicado": {
         "name": "RAGA ROMERO, XAVIER JESÚS",
-        "adj_order": 206,
-        "bolsa_num": 206,
-        "centro": "ALFAFAR(46016713)IES 25 D'ABRIL"
+        "adj_order": 203,
+        "bolsa_num": 203,
+        "centro": "ALAQUÀS(46000161)IES DOCTOR FAUSTÍ BARBERÁ"
       }
     },
     "208": {
@@ -131,17 +126,17 @@
       "name": "BIOLOGIA I GEOLOGIA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1330,
-      "total_convocados_adj": 487,
-      "total_plazas_hoy": 11,
+      "total_convocados_adj": 480,
+      "total_plazas_hoy": 5,
       "total_desactivados": 361,
-      "total_no_participat": 4,
+      "total_no_participat": 3,
       "total_activos_espera": 111,
-      "corte_bolsa_num": 352,
+      "corte_bolsa_num": 350,
       "ultimo_adjudicado": {
-        "name": "LOZANO SANCHEZ, PATRICIA",
-        "adj_order": 352,
-        "bolsa_num": 352,
-        "centro": "ELX(03014514)IES JOANOT MARTORELL"
+        "name": "MIGUEL ROMEU, CARLES",
+        "adj_order": 350,
+        "bolsa_num": 350,
+        "centro": "ALFAFAR(46016713)IES 25 D'ABRIL"
       }
     },
     "209": {
@@ -149,17 +144,17 @@
       "name": "DIBUIX",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1051,
-      "total_convocados_adj": 461,
+      "total_convocados_adj": 459,
       "total_plazas_hoy": 4,
-      "total_desactivados": 276,
+      "total_desactivados": 275,
       "total_no_participat": 0,
-      "total_activos_espera": 181,
-      "corte_bolsa_num": 284,
+      "total_activos_espera": 180,
+      "corte_bolsa_num": 145,
       "ultimo_adjudicado": {
-        "name": "LOPEZ GALVEZ, PEDRO",
-        "adj_order": 284,
-        "bolsa_num": 284,
-        "centro": "VALÈNCIA(46013232)ESCOLA D'ART I SUPERIOR DE DISSENY DE VALENCIA"
+        "name": "ROSSELLO SEGUI, MARIA",
+        "adj_order": 145,
+        "bolsa_num": 145,
+        "centro": "ELX(03012773)IES TIRANT LO BLANC"
       }
     },
     "210": {
@@ -167,17 +162,17 @@
       "name": "FRANCÉS",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 294,
-      "total_convocados_adj": 75,
+      "total_convocados_adj": 74,
       "total_plazas_hoy": 1,
       "total_desactivados": 68,
       "total_no_participat": 0,
-      "total_activos_espera": 6,
-      "corte_bolsa_num": 54,
+      "total_activos_espera": 5,
+      "corte_bolsa_num": 74,
       "ultimo_adjudicado": {
-        "name": "REVILLA SANCHEZ GRANDE, CLAUDIA",
-        "adj_order": 54,
-        "bolsa_num": 54,
-        "centro": "CALLOSA DE SEGURA(03003486)IES VEGA BAJA"
+        "name": "GINER SIRVENT, JUAN JOSE",
+        "adj_order": 74,
+        "bolsa_num": 74,
+        "centro": "VALÈNCIA(46019763)IES JOSÉ BALLESTER GOZALVO"
       }
     },
     "211": {
@@ -185,17 +180,17 @@
       "name": "ANGLÉS",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1595,
-      "total_convocados_adj": 424,
-      "total_plazas_hoy": 6,
-      "total_desactivados": 302,
+      "total_convocados_adj": 421,
+      "total_plazas_hoy": 9,
+      "total_desactivados": 295,
       "total_no_participat": 1,
-      "total_activos_espera": 115,
-      "corte_bolsa_num": 264,
+      "total_activos_espera": 116,
+      "corte_bolsa_num": 157,
       "ultimo_adjudicado": {
-        "name": "TOMAS GARCIA, PAULA",
-        "adj_order": 264,
-        "bolsa_num": 264,
-        "centro": "CHESTE(46018761)CIPFP COMPLEJO EDUCATIVO DE CHESTE"
+        "name": "AVILA CARRANZA, DAIANA STEFANIA",
+        "adj_order": 157,
+        "bolsa_num": 157,
+        "centro": "MISLATA(46024151)IES MOLÍ DEL SOL"
       }
     },
     "212": {
@@ -230,16 +225,16 @@
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 654,
       "total_convocados_adj": 226,
-      "total_plazas_hoy": 3,
-      "total_desactivados": 186,
+      "total_plazas_hoy": 5,
+      "total_desactivados": 187,
       "total_no_participat": 2,
-      "total_activos_espera": 35,
-      "corte_bolsa_num": 59,
+      "total_activos_espera": 32,
+      "corte_bolsa_num": 111,
       "ultimo_adjudicado": {
-        "name": "ORTIZ MIRA, CARLOS",
-        "adj_order": 59,
-        "bolsa_num": 59,
-        "centro": "RIBA-ROJA DE TÚRIA(46020327)IES PLA DE NADAL"
+        "name": "FERNANDEZ ALIAGA, MAR",
+        "adj_order": 111,
+        "bolsa_num": 111,
+        "centro": "XÀTIVA(46004759)CEIP LA BOLA"
       }
     },
     "217": {
@@ -247,17 +242,17 @@
       "name": "EDUCACIÓ FÍSICA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1529,
-      "total_convocados_adj": 775,
-      "total_plazas_hoy": 4,
-      "total_desactivados": 223,
+      "total_convocados_adj": 778,
+      "total_plazas_hoy": 5,
+      "total_desactivados": 224,
       "total_no_participat": 0,
-      "total_activos_espera": 548,
-      "corte_bolsa_num": 339,
+      "total_activos_espera": 549,
+      "corte_bolsa_num": 116,
       "ultimo_adjudicado": {
-        "name": "ROSELL BABILONI, LAIA",
-        "adj_order": 339,
-        "bolsa_num": 339,
-        "centro": "VALL D'ALBA(12005544)IES LA VALL D'ALBA"
+        "name": "MONTAÑANA OLASO, VICENTE",
+        "adj_order": 116,
+        "bolsa_num": 116,
+        "centro": "ALDAIA(46015071)CEIP PLATERO Y YO"
       }
     },
     "218": {
@@ -265,17 +260,17 @@
       "name": "ORIENTACIÓ EDUCATIVA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 2012,
-      "total_convocados_adj": 429,
-      "total_plazas_hoy": 6,
-      "total_desactivados": 356,
+      "total_convocados_adj": 427,
+      "total_plazas_hoy": 2,
+      "total_desactivados": 357,
       "total_no_participat": 8,
-      "total_activos_espera": 59,
-      "corte_bolsa_num": 429,
+      "total_activos_espera": 60,
+      "corte_bolsa_num": 151,
       "ultimo_adjudicado": {
-        "name": "PEIRO BATALLER, NEUS",
-        "adj_order": 429,
-        "bolsa_num": 429,
-        "centro": "COX(03003863)CEIP VIRGEN DEL CARMEN"
+        "name": "MESEGUER GALDON, PAU",
+        "adj_order": 151,
+        "bolsa_num": 151,
+        "centro": "BORRIANA(12006998)CEIP NOVENES DE CALATRAVA"
       }
     },
     "219": {
@@ -283,17 +278,17 @@
       "name": "TECNOLOGIA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1887,
-      "total_convocados_adj": 674,
-      "total_plazas_hoy": 5,
-      "total_desactivados": 608,
+      "total_convocados_adj": 671,
+      "total_plazas_hoy": 8,
+      "total_desactivados": 603,
       "total_no_participat": 10,
-      "total_activos_espera": 51,
-      "corte_bolsa_num": 674,
+      "total_activos_espera": 50,
+      "corte_bolsa_num": 671,
       "ultimo_adjudicado": {
-        "name": "FAUS CAMARENA, RAFAEL",
-        "adj_order": 674,
-        "bolsa_num": 674,
-        "centro": "RIBA-ROJA DE TÚRIA(46020327)IES PLA DE NADAL"
+        "name": "DELGADO LLOP, ADRIAN",
+        "adj_order": 671,
+        "bolsa_num": 671,
+        "centro": "VINARÒS(12006172)SECCIÓ DE L'IES JOSÉ VILAPLANA A VINARÒS"
       }
     },
     "222": {
@@ -301,17 +296,17 @@
       "name": "FORMACIÓ I ORIENTACIÓ LABORAL",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1108,
-      "total_convocados_adj": 425,
-      "total_plazas_hoy": 6,
+      "total_convocados_adj": 423,
+      "total_plazas_hoy": 3,
       "total_desactivados": 238,
       "total_no_participat": 2,
-      "total_activos_espera": 179,
-      "corte_bolsa_num": 371,
+      "total_activos_espera": 180,
+      "corte_bolsa_num": 60,
       "ultimo_adjudicado": {
-        "name": "ENGUIX CHOFRE, MARIA JOSEFA",
-        "adj_order": 371,
-        "bolsa_num": 371,
-        "centro": "VALÈNCIA(46022257)IES CONSELLERIA"
+        "name": "MARTINEZ SAN NICOLAS, MARIA GERTRUDIS",
+        "adj_order": 60,
+        "bolsa_num": 60,
+        "centro": "ELX(03005082)IES SIXTO MARCO"
       }
     },
     "224": {
@@ -320,29 +315,34 @@
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 531,
       "total_convocados_adj": 185,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 150,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 149,
       "total_no_participat": 1,
       "total_activos_espera": 34,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "corte_bolsa_num": 36,
+      "ultimo_adjudicado": {
+        "name": "SALVADOR MONTOLIO, MARIA CARMEN",
+        "adj_order": 36,
+        "bolsa_num": 36,
+        "centro": "CASTELLÓ DE LA PLANA(12001307)IES POLITÈCNIC"
+      }
     },
     "226": {
       "code": "226",
       "name": "SISTEMES ELECTRÒNICS",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 339,
-      "total_convocados_adj": 123,
-      "total_plazas_hoy": 3,
-      "total_desactivados": 111,
+      "total_convocados_adj": 121,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 110,
       "total_no_participat": 0,
-      "total_activos_espera": 9,
-      "corte_bolsa_num": 123,
+      "total_activos_espera": 10,
+      "corte_bolsa_num": 103,
       "ultimo_adjudicado": {
-        "name": "IBORRA ALBERT, ALEJANDRO",
-        "adj_order": 123,
-        "bolsa_num": 123,
-        "centro": "LLÍRIA(46018621)IES LAURONA"
+        "name": "ORTEGA MARTINEZ, DAVID",
+        "adj_order": 103,
+        "bolsa_num": 103,
+        "centro": "ELDA(03005768)IES LA TORRETA"
       }
     },
     "227": {
@@ -350,18 +350,13 @@
       "name": "ORGANITZACIÓ I PROCESSOS DE MANT. VEH",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 447,
-      "total_convocados_adj": 144,
-      "total_plazas_hoy": 1,
+      "total_convocados_adj": 143,
+      "total_plazas_hoy": 0,
       "total_desactivados": 120,
       "total_no_participat": 2,
       "total_activos_espera": 21,
-      "corte_bolsa_num": 142,
-      "ultimo_adjudicado": {
-        "name": "MARTINEZ CANDEL, LORENA",
-        "adj_order": 142,
-        "bolsa_num": 142,
-        "centro": "ORIHUELA(03007418)CIPFP EL PALMERAL"
-      }
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "232": {
       "code": "232",
@@ -381,13 +376,18 @@
       "name": "ASSESSORIA I PROCESSOS D'IMATGE PERS",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 124,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 41,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 31,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 9,
+      "corte_bolsa_num": 6,
+      "ultimo_adjudicado": {
+        "name": "VICENT JUAN, ROSA",
+        "adj_order": 6,
+        "bolsa_num": 6,
+        "centro": "VALÈNCIA(46013050)IES EL CABANYAL"
+      }
     },
     "237": {
       "code": "237",
@@ -433,17 +433,17 @@
       "name": "INTERVENCIÓ SOCIOCOMUNITÀRIA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1119,
-      "total_convocados_adj": 336,
-      "total_plazas_hoy": 4,
-      "total_desactivados": 194,
+      "total_convocados_adj": 334,
+      "total_plazas_hoy": 2,
+      "total_desactivados": 195,
       "total_no_participat": 1,
-      "total_activos_espera": 137,
-      "corte_bolsa_num": 116,
+      "total_activos_espera": 136,
+      "corte_bolsa_num": 163,
       "ultimo_adjudicado": {
-        "name": "CERDA MARTINEZ, PABLO",
-        "adj_order": 116,
-        "bolsa_num": 116,
-        "centro": "ALFAFAR(46016713)IES 25 D'ABRIL"
+        "name": "POLO ALCON, VERONICA",
+        "adj_order": 163,
+        "bolsa_num": 163,
+        "centro": "BUGARRA(46002091)SAN JUAN BAUTISTA"
       }
     },
     "243": {
@@ -464,30 +464,35 @@
       "name": "PROCESSOS I MITJANS DE COMUNICACIÓ",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 252,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 127,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 86,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 40,
+      "corte_bolsa_num": 15,
+      "ultimo_adjudicado": {
+        "name": "ESTIVALIS TORRENT, LUIS",
+        "adj_order": 15,
+        "bolsa_num": 15,
+        "centro": "TORRENT(46016397)IES LA MARXADELLA"
+      }
     },
     "254": {
       "code": "254",
       "name": "INFORMÀTICA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1298,
-      "total_convocados_adj": 425,
-      "total_plazas_hoy": 3,
-      "total_desactivados": 357,
+      "total_convocados_adj": 422,
+      "total_plazas_hoy": 2,
+      "total_desactivados": 356,
       "total_no_participat": 21,
-      "total_activos_espera": 44,
-      "corte_bolsa_num": 217,
+      "total_activos_espera": 43,
+      "corte_bolsa_num": 174,
       "ultimo_adjudicado": {
-        "name": "SUAREZ  FAUS, ANDREA",
-        "adj_order": 217,
-        "bolsa_num": 217,
-        "centro": "CASTELLÓ DE LA PLANA(12004217)IES EL CAMINÀS"
+        "name": "CARRION LLORIA, TALIA",
+        "adj_order": 174,
+        "bolsa_num": 174,
+        "centro": "PEGO(03007613)IES ENRIC VALOR"
       }
     },
     "256": {
@@ -495,17 +500,17 @@
       "name": "LLENGUA I LITERATURA VALENCIANA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1338,
-      "total_convocados_adj": 322,
-      "total_plazas_hoy": 6,
-      "total_desactivados": 272,
+      "total_convocados_adj": 320,
+      "total_plazas_hoy": 4,
+      "total_desactivados": 273,
       "total_no_participat": 0,
-      "total_activos_espera": 44,
-      "corte_bolsa_num": 323,
+      "total_activos_espera": 43,
+      "corte_bolsa_num": 150,
       "ultimo_adjudicado": {
-        "name": "ROMERO MENARGUES, HERMINIA DEL CARMEN",
-        "adj_order": 323,
-        "bolsa_num": 323,
-        "centro": "COX(03015245)IES DE COX"
+        "name": "GARCIA PONS, PAU",
+        "adj_order": 150,
+        "bolsa_num": 150,
+        "centro": "VALÈNCIA(46012963)IES JUAN DE GARAY"
       }
     },
     "261": {
@@ -513,17 +518,17 @@
       "name": "ECONOMIA",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 567,
-      "total_convocados_adj": 190,
-      "total_plazas_hoy": 3,
+      "total_convocados_adj": 188,
+      "total_plazas_hoy": 1,
       "total_desactivados": 168,
       "total_no_participat": 0,
       "total_activos_espera": 19,
-      "corte_bolsa_num": 63,
+      "corte_bolsa_num": 40,
       "ultimo_adjudicado": {
-        "name": "LLACER ARNAU, SILVIA",
-        "adj_order": 63,
-        "bolsa_num": 63,
-        "centro": "MOIXENT(46020431)IES DE MOIXENT"
+        "name": "CASTELLO LLISO, MARIA ELENA",
+        "adj_order": 40,
+        "bolsa_num": 40,
+        "centro": "PUERTO (EL)(46007748)IES CAMP DE MORVEDRE"
       }
     },
     "263": {
@@ -531,17 +536,17 @@
       "name": "ADMINISTRACIÓ D'EMPRESES",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 781,
-      "total_convocados_adj": 370,
-      "total_plazas_hoy": 2,
+      "total_convocados_adj": 368,
+      "total_plazas_hoy": 3,
       "total_desactivados": 232,
       "total_no_participat": 0,
-      "total_activos_espera": 136,
-      "corte_bolsa_num": 50,
+      "total_activos_espera": 133,
+      "corte_bolsa_num": 61,
       "ultimo_adjudicado": {
-        "name": "PILLET MARTINEZ, PATRICIA",
-        "adj_order": 50,
-        "bolsa_num": 50,
-        "centro": "SANT VICENT DEL RASPEIG(03008423)IES SAN VICENTE"
+        "name": "MENEU MONZONIS, CRISTOBAL JOSE",
+        "adj_order": 61,
+        "bolsa_num": 61,
+        "centro": "MISLATA(46019660)CIPFP MISLATA"
       }
     },
     "264": {
@@ -562,17 +567,17 @@
       "name": "ORGANITZACIÓ I GESTIÓ COMERCIAL",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1047,
-      "total_convocados_adj": 388,
-      "total_plazas_hoy": 4,
-      "total_desactivados": 307,
+      "total_convocados_adj": 386,
+      "total_plazas_hoy": 5,
+      "total_desactivados": 308,
       "total_no_participat": 4,
-      "total_activos_espera": 73,
-      "corte_bolsa_num": 320,
+      "total_activos_espera": 69,
+      "corte_bolsa_num": 185,
       "ultimo_adjudicado": {
-        "name": "ENGUIX CHOFRE, MARIA JOSEFA",
-        "adj_order": 320,
-        "bolsa_num": 320,
-        "centro": "VALÈNCIA(46022257)IES CONSELLERIA"
+        "name": "TORMOS CASAMAYOR, SILVIA",
+        "adj_order": 185,
+        "bolsa_num": 185,
+        "centro": "ALZIRA(46000754)CIPFP LUIS SUÑER SANCHIS"
       }
     },
     "266": {
@@ -580,13 +585,18 @@
       "name": "ORGANITZACIÓ I PROJECTES DE SISTEMES",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 482,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 175,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 147,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 27,
+      "corte_bolsa_num": 122,
+      "ultimo_adjudicado": {
+        "name": "ORTEGA MARTINEZ, DAVID",
+        "adj_order": 122,
+        "bolsa_num": 122,
+        "centro": "ELDA(03005768)IES LA TORRETA"
+      }
     },
     "268": {
       "code": "268",
@@ -594,12 +604,17 @@
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 141,
       "total_convocados_adj": 41,
-      "total_plazas_hoy": 0,
+      "total_plazas_hoy": 1,
       "total_desactivados": 40,
       "total_no_participat": 0,
-      "total_activos_espera": 1,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 14,
+      "ultimo_adjudicado": {
+        "name": "ACOSTA ANDREU, AMALIA",
+        "adj_order": 14,
+        "bolsa_num": 14,
+        "centro": "ORIHUELA(03007418)CIPFP EL PALMERAL"
+      }
     },
     "269": {
       "code": "269",
@@ -619,13 +634,18 @@
       "name": "PROCESSOS DIAGN. CLÍNIC I PRO. ORTOPR",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 261,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 93,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 78,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 14,
+      "corte_bolsa_num": 16,
+      "ultimo_adjudicado": {
+        "name": "LOZANO SANCHEZ, CESAR",
+        "adj_order": 16,
+        "bolsa_num": 16,
+        "centro": "SANT VICENT DEL RASPEIG(03010442)CIPFP CANASTELL"
+      }
     },
     "271": {
       "code": "271",
@@ -697,13 +717,18 @@
       "name": "INSTAL·LACIONS ELECTROTÈCNIQUES",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 383,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
-      "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_convocados_adj": 95,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 82,
+      "total_no_participat": 3,
+      "total_activos_espera": 9,
+      "corte_bolsa_num": 46,
+      "ultimo_adjudicado": {
+        "name": "ORTEGA MARTINEZ, DAVID",
+        "adj_order": 46,
+        "bolsa_num": 46,
+        "centro": "ELDA(03005768)IES LA TORRETA"
+      }
     },
     "2A4": {
       "code": "2A4",
@@ -723,9 +748,9 @@
       "name": "MÀQUINES, SERVEIS I PRODUCCIÓ",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 3,
-      "total_convocados_adj": 0,
+      "total_convocados_adj": 1,
       "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_desactivados": 1,
       "total_no_participat": 0,
       "total_activos_espera": 0,
       "corte_bolsa_num": 0,
@@ -788,11 +813,11 @@
       "name": "OPERACIONS I EQUIPS DE PRODUCCIÓ AGR",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 397,
-      "total_convocados_adj": 0,
+      "total_convocados_adj": 150,
       "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_desactivados": 132,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
+      "total_activos_espera": 18,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
     },
@@ -801,60 +826,6 @@
       "name": "PROCED. DIAG. CLÍNIC I ORTOPROTÈSIC",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 331,
-      "total_convocados_adj": 134,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 91,
-      "total_no_participat": 0,
-      "total_activos_espera": 42,
-      "corte_bolsa_num": 26,
-      "ultimo_adjudicado": {
-        "name": "SEMPERE DIEZ, CARLOS",
-        "adj_order": 26,
-        "bolsa_num": 26,
-        "centro": "ELX(03012050)IES MONTSERRAT ROIG"
-      }
-    },
-    "2B3": {
-      "code": "2B3",
-      "name": "PROCEDIMENTS SANITARIS I ASSISTENCIAL",
-      "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
-      "total_bolsa_inicial": 635,
-      "total_convocados_adj": 298,
-      "total_plazas_hoy": 2,
-      "total_desactivados": 182,
-      "total_no_participat": 0,
-      "total_activos_espera": 114,
-      "corte_bolsa_num": 66,
-      "ultimo_adjudicado": {
-        "name": "PEREZ MARTINEZ, MARIA",
-        "adj_order": 66,
-        "bolsa_num": 66,
-        "centro": "GANDIA(46015587)IES TIRANT LO BLANC"
-      }
-    },
-    "2B4": {
-      "code": "2B4",
-      "name": "PROCESSOS COMERCIALS",
-      "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
-      "total_bolsa_inicial": 491,
-      "total_convocados_adj": 165,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 125,
-      "total_no_participat": 0,
-      "total_activos_espera": 39,
-      "corte_bolsa_num": 28,
-      "ultimo_adjudicado": {
-        "name": "RUIZ MORATAL, ORIOL",
-        "adj_order": 28,
-        "bolsa_num": 28,
-        "centro": "VALÈNCIA(46025799)CENTRE PÚBLIC D'EDUCACIÓ A DISTÀNCIA CEED"
-      }
-    },
-    "2B5": {
-      "code": "2B5",
-      "name": "PROCESSOS DE GESTIÓ ADMINISTRATIVA",
-      "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
-      "total_bolsa_inicial": 620,
       "total_convocados_adj": 0,
       "total_plazas_hoy": 0,
       "total_desactivados": 0,
@@ -862,6 +833,50 @@
       "total_activos_espera": 0,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
+    },
+    "2B3": {
+      "code": "2B3",
+      "name": "PROCEDIMENTS SANITARIS I ASSISTENCIAL",
+      "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
+      "total_bolsa_inicial": 635,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
+      "total_no_participat": 0,
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
+    },
+    "2B4": {
+      "code": "2B4",
+      "name": "PROCESSOS COMERCIALS",
+      "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
+      "total_bolsa_inicial": 491,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
+      "total_no_participat": 0,
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
+    },
+    "2B5": {
+      "code": "2B5",
+      "name": "PROCESSOS DE GESTIÓ ADMINISTRATIVA",
+      "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
+      "total_bolsa_inicial": 620,
+      "total_convocados_adj": 195,
+      "total_plazas_hoy": 4,
+      "total_desactivados": 151,
+      "total_no_participat": 1,
+      "total_activos_espera": 39,
+      "corte_bolsa_num": 148,
+      "ultimo_adjudicado": {
+        "name": "OLTRA DOMINGUEZ, BEGOÑA",
+        "adj_order": 148,
+        "bolsa_num": 148,
+        "centro": "VALÈNCIA(46025799)CENTRE PÚBLIC D'EDUCACIÓ A DISTÀNCIA CEED"
+      }
     },
     "2B6": {
       "code": "2B6",
@@ -881,17 +896,17 @@
       "name": "SERVEIS A LA COMUNITAT",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 1562,
-      "total_convocados_adj": 359,
-      "total_plazas_hoy": 6,
-      "total_desactivados": 217,
+      "total_convocados_adj": 356,
+      "total_plazas_hoy": 5,
+      "total_desactivados": 219,
       "total_no_participat": 3,
-      "total_activos_espera": 133,
-      "corte_bolsa_num": 149,
+      "total_activos_espera": 129,
+      "corte_bolsa_num": 145,
       "ultimo_adjudicado": {
         "name": "GARCIA SAIZ, SONIA",
-        "adj_order": 149,
-        "bolsa_num": 149,
-        "centro": "ALGINET(46020421)IES HORT DE FELIU"
+        "adj_order": 145,
+        "bolsa_num": 145,
+        "centro": "VALÈNCIA(46012525)CEP PRIMER MARQUÉS DEL TURIA"
       }
     },
     "2B8": {
@@ -899,29 +914,24 @@
       "name": "SISTEMES I APLICACIONS INFORMÀTIQUES",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 714,
-      "total_convocados_adj": 184,
-      "total_plazas_hoy": 3,
-      "total_desactivados": 162,
+      "total_convocados_adj": 182,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 163,
       "total_no_participat": 4,
       "total_activos_espera": 15,
-      "corte_bolsa_num": 172,
-      "ultimo_adjudicado": {
-        "name": "ALBA SEMPERE, MIGUEL",
-        "adj_order": 172,
-        "bolsa_num": 172,
-        "centro": "ELX(03009661)CIPFP LA TORRETA"
-      }
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "2B9": {
       "code": "2B9",
       "name": "TÈCNIQUES I PROCEDIMENTS D'IMATGE I SO",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 128,
-      "total_convocados_adj": 0,
+      "total_convocados_adj": 48,
       "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_desactivados": 39,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
+      "total_activos_espera": 9,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
     },
@@ -930,18 +940,13 @@
       "name": "EQUIPS ELECTRÒNICS",
       "cuerpo": "PROFESSORS D'ENSENYAMENT SECUNDARI",
       "total_bolsa_inicial": 236,
-      "total_convocados_adj": 70,
-      "total_plazas_hoy": 3,
-      "total_desactivados": 61,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
       "total_no_participat": 0,
-      "total_activos_espera": 6,
-      "corte_bolsa_num": 69,
-      "ultimo_adjudicado": {
-        "name": "IBORRA ALBERT, ALEJANDRO",
-        "adj_order": 69,
-        "bolsa_num": 69,
-        "centro": "LLÍRIA(46018621)IES LAURONA"
-      }
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "3A1": {
       "code": "3A1",
@@ -974,42 +979,42 @@
       "name": "FABRICACIÓ I INSTAL·LACIÓ DE FUSTERIA I",
       "cuerpo": "PROFESSORS ESPECIALISTES EN SECTORS SINGULARS DE FORMACIÓ PROFESSIONAL",
       "total_bolsa_inicial": 135,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 36,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 35,
       "total_no_participat": 0,
       "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "corte_bolsa_num": 36,
+      "ultimo_adjudicado": {
+        "name": "SALVADOR MONTOLIO, MARIA CARMEN",
+        "adj_order": 36,
+        "bolsa_num": 36,
+        "centro": "CASTELLÓ DE LA PLANA(12001307)IES POLITÈCNIC"
+      }
     },
     "3A4": {
       "code": "3A4",
       "name": "MANTENIMENT DE VEHICLES",
       "cuerpo": "PROFESSORS ESPECIALISTES EN SECTORS SINGULARS DE FORMACIÓ PROFESSIONAL",
       "total_bolsa_inicial": 346,
-      "total_convocados_adj": 97,
-      "total_plazas_hoy": 2,
-      "total_desactivados": 83,
+      "total_convocados_adj": 95,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 82,
       "total_no_participat": 2,
-      "total_activos_espera": 10,
-      "corte_bolsa_num": 41,
-      "ultimo_adjudicado": {
-        "name": "MARTINEZ CANDEL, LORENA",
-        "adj_order": 41,
-        "bolsa_num": 41,
-        "centro": "ORIHUELA(03007418)CIPFP EL PALMERAL"
-      }
+      "total_activos_espera": 11,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "3A5": {
       "code": "3A5",
       "name": "MECANITZAT I MANTENIMENT DE MÀQUINES",
       "cuerpo": "PROFESSORS ESPECIALISTES EN SECTORS SINGULARS DE FORMACIÓ PROFESSIONAL",
       "total_bolsa_inicial": 322,
-      "total_convocados_adj": 0,
+      "total_convocados_adj": 78,
       "total_plazas_hoy": 0,
-      "total_desactivados": 0,
-      "total_no_participat": 0,
-      "total_activos_espera": 0,
+      "total_desactivados": 71,
+      "total_no_participat": 3,
+      "total_activos_espera": 4,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
     },
@@ -1031,13 +1036,18 @@
       "name": "PERRUQUERIA",
       "cuerpo": "PROFESSORS ESPECIALISTES EN SECTORS SINGULARS DE FORMACIÓ PROFESSIONAL",
       "total_bolsa_inicial": 105,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 20,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 13,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 6,
+      "corte_bolsa_num": 10,
+      "ultimo_adjudicado": {
+        "name": "UREÑA ALVAREZ, RAFAEL",
+        "adj_order": 10,
+        "bolsa_num": 10,
+        "centro": "ASPE(03014800)IES VILLA DE ASPE"
+      }
     },
     "3A8": {
       "code": "3A8",
@@ -1057,13 +1067,18 @@
       "name": "SERVEIS DE RESTAURACIÓ",
       "cuerpo": "PROFESSORS ESPECIALISTES EN SECTORS SINGULARS DE FORMACIÓ PROFESSIONAL",
       "total_bolsa_inicial": 98,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
-      "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_convocados_adj": 17,
+      "total_plazas_hoy": 2,
+      "total_desactivados": 10,
+      "total_no_participat": 1,
+      "total_activos_espera": 4,
+      "corte_bolsa_num": 13,
+      "ultimo_adjudicado": {
+        "name": "RUBIO BERENGUER, VIRGINIA",
+        "adj_order": 13,
+        "bolsa_num": 13,
+        "centro": "SANT VICENT DEL RASPEIG(03010442)CIPFP CANASTELL"
+      }
     },
     "3B1": {
       "code": "3B1",
@@ -1174,17 +1189,17 @@
       "name": "ANGLÉS",
       "cuerpo": "PROFESSORS D'ESCOLES D'IDIOMES",
       "total_bolsa_inicial": 459,
-      "total_convocados_adj": 98,
+      "total_convocados_adj": 96,
       "total_plazas_hoy": 2,
-      "total_desactivados": 84,
+      "total_desactivados": 82,
       "total_no_participat": 0,
       "total_activos_espera": 12,
-      "corte_bolsa_num": 54,
+      "corte_bolsa_num": 40,
       "ultimo_adjudicado": {
-        "name": "VALLES GOZALVEZ, ANDREA",
-        "adj_order": 54,
-        "bolsa_num": 54,
-        "centro": "ALZIRA(46018382)ESCOLA OFICIAL IDIOMES ALZIRA"
+        "name": "RODRIGO FERNANDEZ, MARINA",
+        "adj_order": 40,
+        "bolsa_num": 40,
+        "centro": "VALÈNCIA(46036414)ESCOLA OFICIAL IDIOMES VALÈNCIA-BENICALAP"
       }
     },
     "412": {
@@ -1192,18 +1207,13 @@
       "name": "ITALIÀ",
       "cuerpo": "PROFESSORS D'ESCOLES D'IDIOMES",
       "total_bolsa_inicial": 51,
-      "total_convocados_adj": 16,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 13,
-      "total_no_participat": 1,
-      "total_activos_espera": 1,
-      "corte_bolsa_num": 11,
-      "ultimo_adjudicado": {
-        "name": "REBOLLO PUIGCERVER, ALEJANDRO",
-        "adj_order": 11,
-        "bolsa_num": 11,
-        "centro": "CASTELLÓ DE LA PLANA(12004311)ESCOLA OFICIAL IDIOMES CASTELLÓ DE LA PLANA"
-      }
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
+      "total_no_participat": 0,
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "413": {
       "code": "413",
@@ -1223,9 +1233,9 @@
       "name": "PORTUGUÉS",
       "cuerpo": "PROFESSORS D'ESCOLES D'IDIOMES",
       "total_bolsa_inicial": 11,
-      "total_convocados_adj": 4,
+      "total_convocados_adj": 0,
       "total_plazas_hoy": 0,
-      "total_desactivados": 4,
+      "total_desactivados": 0,
       "total_no_participat": 0,
       "total_activos_espera": 0,
       "corte_bolsa_num": 0,
@@ -1301,18 +1311,13 @@
       "name": "COMPOSICIÓ",
       "cuerpo": "CATEDRÀTICS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 22,
-      "total_convocados_adj": 5,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 4,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
       "total_no_participat": 0,
       "total_activos_espera": 0,
-      "corte_bolsa_num": 3,
-      "ultimo_adjudicado": {
-        "name": "CAMARERO MANZANERO, JORGE",
-        "adj_order": 3,
-        "bolsa_num": 3,
-        "centro": "VALÈNCIA(46013219)CONSERVATORI SUPERIOR DE MÚSICA JOAQUÍN RODRIGO"
-      }
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "5A2": {
       "code": "5A2",
@@ -2164,18 +2169,13 @@
       "name": "CANT",
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 27,
-      "total_convocados_adj": 47,
-      "total_plazas_hoy": 2,
-      "total_desactivados": 15,
-      "total_no_participat": 14,
-      "total_activos_espera": 16,
-      "corte_bolsa_num": 19,
-      "ultimo_adjudicado": {
-        "name": "BELLIDO CERDA, MARIA TERESA",
-        "adj_order": 19,
-        "bolsa_num": 19,
-        "centro": "BURJASSOT(46017493)IES VICENT ANDRÉS ESTELLÉS"
-      }
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
+      "total_no_participat": 0,
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "6A3": {
       "code": "6A3",
@@ -2183,12 +2183,17 @@
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 48,
       "total_convocados_adj": 19,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 18,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 17,
       "total_no_participat": 0,
       "total_activos_espera": 1,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "corte_bolsa_num": 3,
+      "ultimo_adjudicado": {
+        "name": "MAÑEZ MIRALLES, LAURA",
+        "adj_order": 3,
+        "bolsa_num": 3,
+        "centro": "CARCAIXENT(46016877)CONSERVATORI PROFESSIONAL DE MÚSICA MESTRE VERT"
+      }
     },
     "6A4": {
       "code": "6A4",
@@ -2364,18 +2369,13 @@
       "name": "ORGUE",
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 6,
-      "total_convocados_adj": 3,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 2,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
       "total_no_participat": 0,
       "total_activos_espera": 0,
-      "corte_bolsa_num": 3,
-      "ultimo_adjudicado": {
-        "name": "TAKANO, ATSUKO",
-        "adj_order": 3,
-        "bolsa_num": 3,
-        "centro": "VALÈNCIA(46021691)CONSERVATORI PROFESSIONAL DE MÚSICA NÚMERO 2"
-      }
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "6C0": {
       "code": "6C0",
@@ -2460,13 +2460,18 @@
       "name": "TROMPETA",
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 50,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 26,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 15,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 10,
+      "corte_bolsa_num": 11,
+      "ultimo_adjudicado": {
+        "name": "ALBIACH BUENO, OSCAR",
+        "adj_order": 11,
+        "bolsa_num": 11,
+        "centro": "CULLERA(46017894)CONSERVATORI PROFESSIONAL DE MÚSICA RAFAEL TALENS PELLÓ"
+      }
     },
     "6C8": {
       "code": "6C8",
@@ -2512,11 +2517,11 @@
       "name": "VIOLÍ",
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 57,
-      "total_convocados_adj": 32,
+      "total_convocados_adj": 33,
       "total_plazas_hoy": 0,
       "total_desactivados": 22,
       "total_no_participat": 1,
-      "total_activos_espera": 9,
+      "total_activos_espera": 10,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
     },
@@ -2564,18 +2569,13 @@
       "name": "DANSA CONTEMPORÀNIA",
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 21,
-      "total_convocados_adj": 5,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 1,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
       "total_no_participat": 0,
-      "total_activos_espera": 3,
-      "corte_bolsa_num": 5,
-      "ultimo_adjudicado": {
-        "name": "FRANCES SALAS, ANDREA",
-        "adj_order": 5,
-        "bolsa_num": 5,
-        "centro": "CASTELLÓ DE LA PLANA(12008338)CONSERVATORI PROFESSIONAL DE DANSA"
-      }
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "6D9": {
       "code": "6D9",
@@ -2712,11 +2712,11 @@
       "name": "BAIX ELÈCTRIC",
       "cuerpo": "PROFESSORS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 10,
-      "total_convocados_adj": 3,
+      "total_convocados_adj": 0,
       "total_plazas_hoy": 0,
       "total_desactivados": 0,
       "total_no_participat": 0,
-      "total_activos_espera": 3,
+      "total_activos_espera": 0,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
     },
@@ -2933,11 +2933,11 @@
       "name": "DISSENY DE PRODUCTE",
       "cuerpo": "PROFESSORS D'ARTS PLÀSTIQUES I DISSENY",
       "total_bolsa_inicial": 20,
-      "total_convocados_adj": 4,
+      "total_convocados_adj": 0,
       "total_plazas_hoy": 0,
-      "total_desactivados": 3,
+      "total_desactivados": 0,
       "total_no_participat": 0,
-      "total_activos_espera": 1,
+      "total_activos_espera": 0,
       "corte_bolsa_num": 0,
       "ultimo_adjudicado": null
     },
@@ -2946,13 +2946,18 @@
       "name": "DISSENY GRÀFIC",
       "cuerpo": "PROFESSORS D'ARTS PLÀSTIQUES I DISSENY",
       "total_bolsa_inicial": 161,
-      "total_convocados_adj": 0,
-      "total_plazas_hoy": 0,
-      "total_desactivados": 0,
+      "total_convocados_adj": 83,
+      "total_plazas_hoy": 1,
+      "total_desactivados": 41,
       "total_no_participat": 0,
-      "total_activos_espera": 0,
-      "corte_bolsa_num": 0,
-      "ultimo_adjudicado": null
+      "total_activos_espera": 41,
+      "corte_bolsa_num": 15,
+      "ultimo_adjudicado": {
+        "name": "MANCHADO GOMEZ, TATIANA",
+        "adj_order": 15,
+        "bolsa_num": 15,
+        "centro": "CASTELLÓ DE LA PLANA(12004308)ESCOLA D'ART I SUPERIOR DE DISSENY DE CASTELLÓ DE LA P"
+      }
     },
     "7B4": {
       "code": "7B4",
@@ -3167,18 +3172,13 @@
       "name": "TÈCNIQUES DE PATRONATGE I CONFECCIÓ",
       "cuerpo": "CATEDRÀTICS DE MÚSICA I ARTS ESCÈNIQUES",
       "total_bolsa_inicial": 19,
-      "total_convocados_adj": 9,
-      "total_plazas_hoy": 1,
-      "total_desactivados": 3,
+      "total_convocados_adj": 0,
+      "total_plazas_hoy": 0,
+      "total_desactivados": 0,
       "total_no_participat": 0,
-      "total_activos_espera": 5,
-      "corte_bolsa_num": 2,
-      "ultimo_adjudicado": {
-        "name": "LOPEZ GALVEZ, PEDRO",
-        "adj_order": 2,
-        "bolsa_num": 2,
-        "centro": "VALÈNCIA(46013232)ESCOLA D'ART I SUPERIOR DE DISSENY DE VALENCIA"
-      }
+      "total_activos_espera": 0,
+      "corte_bolsa_num": 0,
+      "ultimo_adjudicado": null
     },
     "8B9": {
       "code": "8B9",
