@@ -126,7 +126,10 @@ def send_whatsapp_message(
                 time.sleep(1.5)
 
                 try:
-                    send_btn = page.wait_for_selector('button[aria-label="Enviar"], button[data-tab="11"]', timeout=5000)
+                    send_btn = page.wait_for_selector(
+                        'button[aria-label="Enviar"], button[aria-label="Send"], button:has([data-icon="send"]), button:has([data-icon="wds-ic-send-filled"])',
+                        timeout=5000,
+                    )
                     send_btn.click()
                 except Exception:
                     page.keyboard.press("Enter")
@@ -134,6 +137,9 @@ def send_whatsapp_message(
 
             # 2. Enviar documento adjunto si se especificó
             if document_path and os.path.exists(document_path):
+                if page.query_selector('div[role="dialog"][aria-modal="true"]'):
+                    page.keyboard.press("Escape")
+                    time.sleep(0.5)
                 log_print(f"[*] Adjuntando documento: {document_path}...")
                 attach_btn = page.wait_for_selector('button[aria-label="Adjuntar"], [data-icon="plus"], [data-icon="attach-menu-plus"]', timeout=5000)
                 attach_btn.click()
