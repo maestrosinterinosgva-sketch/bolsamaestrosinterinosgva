@@ -1573,5 +1573,68 @@ window.HISTORICO_CORTES = [
         "convocados": 23
       }
     }
+  },
+  {
+    "fecha": "10/12/2026",
+    "total_plazas": 103,
+    "total_convocados": 5876,
+    "especialidades": {
+      "INF": {
+        "plazas": 24,
+        "corte_num": 11948,
+        "corte_nombre": "SANCHEZ VIZCAINO, LUCIA",
+        "activos_espera": 2508,
+        "convocados": 3576
+      },
+      "PRI": {
+        "plazas": 31,
+        "corte_num": 15965,
+        "corte_nombre": "FERRER NAVARRO, ROSARIO DEL MAR",
+        "activos_espera": 524,
+        "convocados": 2053
+      },
+      "PT": {
+        "plazas": 22,
+        "corte_num": null,
+        "corte_nombre": "GASCON PALOP, JOAN",
+        "activos_espera": 98,
+        "convocados": 496
+      },
+      "AL": {
+        "plazas": 8,
+        "corte_num": null,
+        "corte_nombre": "MONTAGUT VIDAL, ANA",
+        "activos_espera": 65,
+        "convocados": 335
+      },
+      "EF": {
+        "plazas": 5,
+        "corte_num": 15875,
+        "corte_nombre": "RUVIRA YAÑEZ, HECTOR",
+        "activos_espera": 158,
+        "convocados": 426
+      },
+      "MUS": {
+        "plazas": 3,
+        "corte_num": null,
+        "corte_nombre": "MARTINEZ MARTINEZ, ALBERTO",
+        "activos_espera": 28,
+        "convocados": 197
+      },
+      "ING": {
+        "plazas": 10,
+        "corte_num": null,
+        "corte_nombre": "NAVARRO CERVERA, ELISA",
+        "activos_espera": 46,
+        "convocados": 483
+      },
+      "FRA": {
+        "plazas": 0,
+        "corte_num": null,
+        "corte_nombre": null,
+        "activos_espera": 2,
+        "convocados": 22
+      }
+    }
   }
 ];
