@@ -1,7 +1,7 @@
 {
   "fecha_adjudicacion": "10/12/2026",
-  "fecha_publicacion": "09/12/2026",
-  "total_plazas": 253,
+  "fecha_publicacion": "10/12/2026",
+  "total_plazas": 252,
   "total_secundaria": 132,
   "total_vacantes": 0,
   "total_sustituciones_indet": 0,
@@ -10,7 +10,7 @@
   "total_jornada_parcial": 0,
   "cuerpos": {
     "PROFESORES ESPECIALISTAS EN SECTORES SINGULARES DE FORMACIÓN PROFESIO": 17,
-    "MAESTROS": 119,
+    "MAESTROS": 118,
     "PROFESORES DE ENSEÑANZA SECUNDARIA": 111,
     "PROFESORES DE MÚSICA Y ARTES ESCÉNICAS": 4,
     "CATEDRÁTICOS DE MÚSICA Y ARTES ESCÉNICAS": 2
