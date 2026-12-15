@@ -1636,5 +1636,68 @@ window.HISTORICO_CORTES = [
         "convocados": 22
       }
     }
+  },
+  {
+    "fecha": "15/12/2026",
+    "total_plazas": 62,
+    "total_convocados": 6497,
+    "especialidades": {
+      "INF": {
+        "plazas": 7,
+        "corte_num": 6288,
+        "corte_nombre": "SEMPERE TORRELLA, CRISTINA",
+        "activos_espera": 2770,
+        "convocados": 3811
+      },
+      "PRI": {
+        "plazas": 24,
+        "corte_num": 11458,
+        "corte_nombre": "MAS CASCANT, ARNAU",
+        "activos_espera": 956,
+        "convocados": 2470
+      },
+      "PT": {
+        "plazas": 24,
+        "corte_num": 11944,
+        "corte_nombre": "IBORRA COLOMINA, PAULA",
+        "activos_espera": 215,
+        "convocados": 604
+      },
+      "AL": {
+        "plazas": 1,
+        "corte_num": 1390,
+        "corte_nombre": "MARGARIT ORTOLA, ANNA",
+        "activos_espera": 164,
+        "convocados": 418
+      },
+      "EF": {
+        "plazas": 3,
+        "corte_num": 9715,
+        "corte_nombre": "MARTINEZ LORENZO, AITOR JULIAN",
+        "activos_espera": 253,
+        "convocados": 523
+      },
+      "MUS": {
+        "plazas": 2,
+        "corte_num": 9064,
+        "corte_nombre": "CATALA REIG, IRENE",
+        "activos_espera": 59,
+        "convocados": 226
+      },
+      "ING": {
+        "plazas": 1,
+        "corte_num": 6677,
+        "corte_nombre": "NAVARRO PORTA, RUBEN",
+        "activos_espera": 149,
+        "convocados": 570
+      },
+      "FRA": {
+        "plazas": 0,
+        "corte_num": null,
+        "corte_nombre": null,
+        "activos_espera": 3,
+        "convocados": 23
+      }
+    }
   }
 ];
